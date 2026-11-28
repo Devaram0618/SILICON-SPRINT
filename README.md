@@ -2,7 +2,7 @@
 
 ## Real-Time Object Detection Using Hardware-Accelerated CNN on AMD Xilinx Kria KV260
 
-Silicon Sprint 2026 – Hardware for AI Frontier: Hardware-Accelerated CNN Inference on Kria KV260
+Silicon Sprint 2026 –  Hardware-Accelerated CNN Inference on Kria KV260
 
 ---
 
